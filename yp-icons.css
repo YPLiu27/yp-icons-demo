@@ -1,0 +1,597 @@
+/*! yp-icons | 526 icons | glyphs from Bootstrap Icons (MIT), Phosphor Icons (MIT), Simple Icons (CC0), theSVG (MIT); see LICENSE-*.txt */
+@font-face {
+  font-family: "yp-icons";
+  src: url("fonts/yp-icons.woff2?v=1119d75d") format("woff2"),
+       url("fonts/yp-icons.woff?v=1119d75d") format("woff");
+  font-display: block;
+}
+
+.yp {
+  display: inline-block;
+  font-family: "yp-icons" !important;
+  font-style: normal;
+  font-weight: normal !important;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  vertical-align: -0.125em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 尺寸 */
+.yp-xs { font-size: 0.75em; }
+.yp-sm { font-size: 0.875em; }
+.yp-lg { font-size: 1.25em; }
+.yp-xl { font-size: 1.5em; }
+.yp-2x { font-size: 2em; }
+.yp-3x { font-size: 3em; }
+.yp-4x { font-size: 4em; }
+.yp-5x { font-size: 5em; }
+
+/* 固定寬度（清單、選單對齊用） */
+.yp-fw { width: 1.25em; text-align: center; }
+
+/* 旋轉／翻轉 */
+.yp-rotate-90 { transform: rotate(90deg); }
+.yp-rotate-180 { transform: rotate(180deg); }
+.yp-rotate-270 { transform: rotate(270deg); }
+.yp-flip-h { transform: scaleX(-1); }
+.yp-flip-v { transform: scaleY(-1); }
+.yp-flip-both { transform: scale(-1, -1); }
+
+/* 箭頭 */
+.yp-arrow-90deg-down::before { content: "\e0f8"; }
+.yp-arrow-90deg-left::before { content: "\e0f9"; }
+.yp-arrow-90deg-right::before { content: "\e0fa"; }
+.yp-arrow-90deg-up::before { content: "\e0fb"; }
+.yp-arrow-bar-down::before { content: "\e0fc"; }
+.yp-arrow-bar-left::before { content: "\e0fd"; }
+.yp-arrow-bar-right::before { content: "\e0fe"; }
+.yp-arrow-bar-up::before { content: "\e0ff"; }
+.yp-arrow-clockwise::before { content: "\e053"; }
+.yp-arrow-counterclockwise::before { content: "\e054"; }
+.yp-arrow-down::before { content: "\e001"; }
+.yp-arrow-down-circle::before { content: "\e100"; }
+.yp-arrow-down-circle-fill::before { content: "\e101"; }
+.yp-arrow-down-left::before { content: "\e102"; }
+.yp-arrow-down-right::before { content: "\e103"; }
+.yp-arrow-down-short::before { content: "\e104"; }
+.yp-arrow-down-square-fill::before { content: "\e105"; }
+.yp-arrow-down-up::before { content: "\e055"; }
+.yp-arrow-left::before { content: "\e002"; }
+.yp-arrow-left-circle::before { content: "\e106"; }
+.yp-arrow-left-circle-fill::before { content: "\e056"; }
+.yp-arrow-left-right::before { content: "\e057"; }
+.yp-arrow-left-short::before { content: "\e107"; }
+.yp-arrow-left-square-fill::before { content: "\e108"; }
+.yp-arrow-repeat::before { content: "\e058"; }
+.yp-arrow-return-left::before { content: "\e109"; }
+.yp-arrow-return-right::before { content: "\e10a"; }
+.yp-arrow-right::before { content: "\e003"; }
+.yp-arrow-right-circle::before { content: "\e10b"; }
+.yp-arrow-right-circle-fill::before { content: "\e059"; }
+.yp-arrow-right-short::before { content: "\e10c"; }
+.yp-arrow-right-square-fill::before { content: "\e10d"; }
+.yp-arrow-up::before { content: "\e004"; }
+.yp-arrow-up-circle::before { content: "\e10e"; }
+.yp-arrow-up-circle-fill::before { content: "\e05a"; }
+.yp-arrow-up-left::before { content: "\e10f"; }
+.yp-arrow-up-right::before { content: "\e005"; }
+.yp-arrow-up-short::before { content: "\e110"; }
+.yp-arrow-up-square-fill::before { content: "\e111"; }
+.yp-arrows-angle-contract::before { content: "\e112"; }
+.yp-arrows-angle-expand::before { content: "\e113"; }
+.yp-arrows-collapse::before { content: "\e114"; }
+.yp-arrows-expand::before { content: "\e115"; }
+.yp-arrows-fullscreen::before { content: "\e116"; }
+.yp-arrows-move::before { content: "\e117"; }
+.yp-caret-down::before { content: "\e11b"; }
+.yp-caret-down-fill::before { content: "\e06e"; }
+.yp-caret-left::before { content: "\e11c"; }
+.yp-caret-left-fill::before { content: "\e06f"; }
+.yp-caret-right::before { content: "\e11d"; }
+.yp-caret-right-fill::before { content: "\e070"; }
+.yp-caret-up::before { content: "\e11e"; }
+.yp-caret-up-fill::before { content: "\e071"; }
+.yp-chevron-compact-down::before { content: "\e11f"; }
+.yp-chevron-compact-left::before { content: "\e120"; }
+.yp-chevron-compact-right::before { content: "\e121"; }
+.yp-chevron-compact-up::before { content: "\e122"; }
+.yp-chevron-double-down::before { content: "\e123"; }
+.yp-chevron-double-left::before { content: "\e077"; }
+.yp-chevron-double-right::before { content: "\e078"; }
+.yp-chevron-double-up::before { content: "\e124"; }
+.yp-chevron-down::before { content: "\e011"; }
+.yp-chevron-left::before { content: "\e012"; }
+.yp-chevron-right::before { content: "\e013"; }
+.yp-chevron-up::before { content: "\e014"; }
+.yp-forward-fill::before { content: "\e125"; }
+.yp-reply-fill::before { content: "\e126"; }
+
+/* 導覽與操作 */
+.yp-box-arrow-in-down::before { content: "\e118"; }
+.yp-box-arrow-in-right::before { content: "\e067"; }
+.yp-box-arrow-left::before { content: "\e119"; }
+.yp-box-arrow-right::before { content: "\e068"; }
+.yp-box-arrow-up::before { content: "\e11a"; }
+.yp-box-arrow-up-right::before { content: "\e008"; }
+.yp-check-lg::before { content: "\e010"; }
+.yp-dash-circle-fill::before { content: "\e086"; }
+.yp-dash-lg::before { content: "\e016"; }
+.yp-filter::before { content: "\e094"; }
+.yp-fullscreen::before { content: "\e099"; }
+.yp-fullscreen-exit::before { content: "\e09a"; }
+.yp-funnel-fill::before { content: "\e01d"; }
+.yp-grid-3x3-gap-fill::before { content: "\e127"; }
+.yp-grid-fill::before { content: "\e021"; }
+.yp-house-door-fill::before { content: "\e023"; }
+.yp-link-45deg::before { content: "\e029"; }
+.yp-list::before { content: "\e02b"; }
+.yp-list-ol::before { content: "\e0ab"; }
+.yp-list-ul::before { content: "\e02c"; }
+.yp-plus-circle-fill::before { content: "\e0bf"; }
+.yp-plus-lg::before { content: "\e035"; }
+.yp-search::before { content: "\e039"; }
+.yp-sliders::before { content: "\e0cb"; }
+.yp-sort-down::before { content: "\e0ce"; }
+.yp-sort-up::before { content: "\e0cf"; }
+.yp-three-dots::before { content: "\e043"; }
+.yp-three-dots-vertical::before { content: "\e0d7"; }
+.yp-x-lg::before { content: "\e04c"; }
+.yp-zoom-in::before { content: "\e04e"; }
+.yp-zoom-out::before { content: "\e0e7"; }
+
+/* 聯絡與位置 */
+.yp-alarm::before { content: "\e050"; }
+.yp-at::before { content: "\e05b"; }
+.yp-calendar-check::before { content: "\e06b"; }
+.yp-calendar-event::before { content: "\e06c"; }
+.yp-calendar3::before { content: "\e00b"; }
+.yp-chat-dots-fill::before { content: "\e00e"; }
+.yp-chat-fill::before { content: "\e075"; }
+.yp-chat-left-text-fill::before { content: "\e076"; }
+.yp-clock-fill::before { content: "\e015"; }
+.yp-compass::before { content: "\e080"; }
+.yp-envelope::before { content: "\e08c"; }
+.yp-envelope-fill::before { content: "\e018"; }
+.yp-geo-alt::before { content: "\e09b"; }
+.yp-geo-alt-fill::before { content: "\e01f"; }
+.yp-globe::before { content: "\e020"; }
+.yp-headset::before { content: "\e0a2"; }
+.yp-mailbox::before { content: "\e0ac"; }
+.yp-map::before { content: "\e02e"; }
+.yp-phone::before { content: "\e032"; }
+.yp-pin-map-fill::before { content: "\e0bc"; }
+.yp-qr-code::before { content: "\e0c0"; }
+.yp-send-fill::before { content: "\e03a"; }
+.yp-telephone::before { content: "\e0d5"; }
+.yp-telephone-fill::before { content: "\e041"; }
+.yp-translate::before { content: "\e045"; }
+
+/* 商務與購物 */
+.yp-award-fill::before { content: "\e006"; }
+.yp-bag-fill::before { content: "\e007"; }
+.yp-bank::before { content: "\e05d"; }
+.yp-bar-chart-fill::before { content: "\e05e"; }
+.yp-basket-fill::before { content: "\e05f"; }
+.yp-box-seam-fill::before { content: "\e069"; }
+.yp-briefcase-fill::before { content: "\e009"; }
+.yp-cart-check::before { content: "\e072"; }
+.yp-cart-fill::before { content: "\e00d"; }
+.yp-cart-plus::before { content: "\e073"; }
+.yp-cash-coin::before { content: "\e074"; }
+.yp-coin::before { content: "\e07f"; }
+.yp-credit-card-fill::before { content: "\e083"; }
+.yp-currency-dollar::before { content: "\e085"; }
+.yp-gift-fill::before { content: "\e09c"; }
+.yp-graph-up-arrow::before { content: "\e09f"; }
+.yp-lightbulb-fill::before { content: "\e027"; }
+.yp-people-fill::before { content: "\e030"; }
+.yp-percent::before { content: "\e0b7"; }
+.yp-person-badge-fill::before { content: "\e0b8"; }
+.yp-person-circle::before { content: "\e0b9"; }
+.yp-person-fill::before { content: "\e031"; }
+.yp-person-plus-fill::before { content: "\e0ba"; }
+.yp-pie-chart-fill::before { content: "\e0bb"; }
+.yp-receipt::before { content: "\e0c1"; }
+.yp-seal-percent-fill::before { content: "\e0eb"; }
+.yp-shop::before { content: "\e0c8"; }
+.yp-tag-fill::before { content: "\e040"; }
+.yp-ticket-perforated-fill::before { content: "\e0d8"; }
+.yp-trophy-fill::before { content: "\e0de"; }
+.yp-truck::before { content: "\e046"; }
+.yp-wallet-fill::before { content: "\e0e5"; }
+
+/* 媒體與檔案 */
+.yp-book-fill::before { content: "\e065"; }
+.yp-camera-fill::before { content: "\e00c"; }
+.yp-clipboard::before { content: "\e079"; }
+.yp-cloud-download-fill::before { content: "\e07a"; }
+.yp-cloud-upload-fill::before { content: "\e07d"; }
+.yp-copy::before { content: "\e081"; }
+.yp-download::before { content: "\e017"; }
+.yp-file-earmark-excel-fill::before { content: "\e08f"; }
+.yp-file-earmark-pdf-fill::before { content: "\e01c"; }
+.yp-file-earmark-text-fill::before { content: "\e090"; }
+.yp-file-earmark-word-fill::before { content: "\e091"; }
+.yp-file-earmark-zip-fill::before { content: "\e092"; }
+.yp-film::before { content: "\e093"; }
+.yp-folder-fill::before { content: "\e098"; }
+.yp-image::before { content: "\e024"; }
+.yp-images::before { content: "\e0a6"; }
+.yp-journal-text::before { content: "\e0a7"; }
+.yp-mic-fill::before { content: "\e0ae"; }
+.yp-music-note-beamed::before { content: "\e0b0"; }
+.yp-newspaper::before { content: "\e0b1"; }
+.yp-paperclip::before { content: "\e0b3"; }
+.yp-pause-fill::before { content: "\e02f"; }
+.yp-pencil-fill::before { content: "\e0b5"; }
+.yp-pencil-square::before { content: "\e0b6"; }
+.yp-play-circle-fill::before { content: "\e033"; }
+.yp-play-fill::before { content: "\e034"; }
+.yp-printer-fill::before { content: "\e036"; }
+.yp-quote::before { content: "\e038"; }
+.yp-save-fill::before { content: "\e0c5"; }
+.yp-skip-backward-fill::before { content: "\e0c9"; }
+.yp-skip-forward-fill::before { content: "\e0ca"; }
+.yp-stop-fill::before { content: "\e0d1"; }
+.yp-trash-fill::before { content: "\e0dc"; }
+.yp-upload::before { content: "\e048"; }
+.yp-volume-mute-fill::before { content: "\e0e3"; }
+.yp-volume-up-fill::before { content: "\e0e4"; }
+
+/* 狀態與提示 */
+.yp-bell-fill::before { content: "\e062"; }
+.yp-bookmark-fill::before { content: "\e066"; }
+.yp-check-circle-fill::before { content: "\e00f"; }
+.yp-emoji-smile::before { content: "\e08b"; }
+.yp-exclamation-circle-fill::before { content: "\e08d"; }
+.yp-exclamation-triangle-fill::before { content: "\e019"; }
+.yp-eye-closed::before { content: "\e0e8"; }
+.yp-eye-fill::before { content: "\e01a"; }
+.yp-eye-slash-fill::before { content: "\e08e"; }
+.yp-fire::before { content: "\e095"; }
+.yp-flag-fill::before { content: "\e096"; }
+.yp-gear-fill::before { content: "\e01e"; }
+.yp-hand-thumbs-down-fill::before { content: "\e0a0"; }
+.yp-hand-thumbs-up-fill::before { content: "\e0a1"; }
+.yp-heart::before { content: "\e0f1"; }
+.yp-heart-fill::before { content: "\e022"; }
+.yp-hourglass-split::before { content: "\e0a4"; }
+.yp-info-circle-fill::before { content: "\e025"; }
+.yp-lightning-charge-fill::before { content: "\e0aa"; }
+.yp-patch-check-fill::before { content: "\e0b4"; }
+.yp-question-circle-fill::before { content: "\e037"; }
+.yp-share-fill::before { content: "\e03b"; }
+.yp-star::before { content: "\e03d"; }
+.yp-star-fill::before { content: "\e03e"; }
+.yp-star-half::before { content: "\e03f"; }
+.yp-universal-access::before { content: "\e0e1"; }
+.yp-x-circle-fill::before { content: "\e04b"; }
+
+/* 社群品牌 */
+.yp-android2::before { content: "\e051"; }
+.yp-anthropic::before { content: "\e0ec"; }
+.yp-apple::before { content: "\e052"; }
+.yp-behance::before { content: "\e061"; }
+.yp-bilibili::before { content: "\e191"; }
+.yp-bluesky::before { content: "\e192"; }
+.yp-claude::before { content: "\e0ed"; }
+.yp-deepseek::before { content: "\e0ee"; }
+.yp-deviantart::before { content: "\e1a3"; }
+.yp-discord::before { content: "\e088"; }
+.yp-douban::before { content: "\e1a4"; }
+.yp-dribbble::before { content: "\e08a"; }
+.yp-facebook::before { content: "\e01b"; }
+.yp-facebook-f::before { content: "\e0e9"; }
+.yp-flickr::before { content: "\e1a7"; }
+.yp-github::before { content: "\e09d"; }
+.yp-github-copilot::before { content: "\e0ef"; }
+.yp-gitlab::before { content: "\e1a8"; }
+.yp-google::before { content: "\e09e"; }
+.yp-google-gemini::before { content: "\e0f0"; }
+.yp-google-maps::before { content: "\e0ea"; }
+.yp-google-meet::before { content: "\e1a9"; }
+.yp-hugging-face::before { content: "\e0f2"; }
+.yp-instagram::before { content: "\e026"; }
+.yp-kakaotalk::before { content: "\e1ab"; }
+.yp-kuaishou::before { content: "\e1ac"; }
+.yp-line::before { content: "\e028"; }
+.yp-linkedin::before { content: "\e02a"; }
+.yp-mastodon::before { content: "\e1ae"; }
+.yp-medium::before { content: "\e1af"; }
+.yp-messenger::before { content: "\e0ad"; }
+.yp-meta::before { content: "\e0f3"; }
+.yp-microsoft-teams::before { content: "\e1b0"; }
+.yp-mistral-ai::before { content: "\e0f4"; }
+.yp-naver::before { content: "\e1b4"; }
+.yp-openai::before { content: "\e0f5"; }
+.yp-patreon::before { content: "\e1b5"; }
+.yp-perplexity::before { content: "\e0f6"; }
+.yp-pinterest::before { content: "\e0bd"; }
+.yp-plurk::before { content: "\e1b6"; }
+.yp-quora::before { content: "\e1b7"; }
+.yp-qwen::before { content: "\e0f7"; }
+.yp-reddit::before { content: "\e0c2"; }
+.yp-signal::before { content: "\e1b9"; }
+.yp-sina-weibo::before { content: "\e1ba"; }
+.yp-skype::before { content: "\e1bb"; }
+.yp-slack::before { content: "\e1bc"; }
+.yp-snapchat::before { content: "\e0cd"; }
+.yp-soundcloud::before { content: "\e1c0"; }
+.yp-spotify::before { content: "\e0d0"; }
+.yp-stack-overflow::before { content: "\e1c1"; }
+.yp-steam::before { content: "\e1c3"; }
+.yp-strava::before { content: "\e1c4"; }
+.yp-substack::before { content: "\e1c5"; }
+.yp-telegram::before { content: "\e0d4"; }
+.yp-tencent-qq::before { content: "\e1c9"; }
+.yp-threads::before { content: "\e042"; }
+.yp-threads-fill::before { content: "\e1cf"; }
+.yp-tiktok::before { content: "\e044"; }
+.yp-tumblr::before { content: "\e1d2"; }
+.yp-twitch::before { content: "\e0df"; }
+.yp-twitter::before { content: "\e1d3"; }
+.yp-twitter-x::before { content: "\e047"; }
+.yp-viber::before { content: "\e1d5"; }
+.yp-vimeo::before { content: "\e1d6"; }
+.yp-vk::before { content: "\e1d7"; }
+.yp-wechat::before { content: "\e049"; }
+.yp-whatsapp::before { content: "\e04a"; }
+.yp-wordpress::before { content: "\e1d9"; }
+.yp-xiaohongshu::before { content: "\e1da"; }
+.yp-yelp::before { content: "\e1db"; }
+.yp-youtube::before { content: "\e04d"; }
+.yp-zhihu::before { content: "\e1dc"; }
+.yp-zoom::before { content: "\e1dd"; }
+
+/* 裝置與科技 */
+.yp-battery-full::before { content: "\e060"; }
+.yp-bluetooth::before { content: "\e064"; }
+.yp-cloud-fill::before { content: "\e07b"; }
+.yp-code-slash::before { content: "\e07e"; }
+.yp-cpu::before { content: "\e082"; }
+.yp-database-fill::before { content: "\e087"; }
+.yp-display::before { content: "\e089"; }
+.yp-laptop::before { content: "\e0a9"; }
+.yp-plug-fill::before { content: "\e0be"; }
+.yp-robot::before { content: "\e0c3"; }
+.yp-router::before { content: "\e0c4"; }
+.yp-server::before { content: "\e0c6"; }
+.yp-smartwatch::before { content: "\e0cc"; }
+.yp-tablet::before { content: "\e0d3"; }
+.yp-terminal-fill::before { content: "\e0d6"; }
+.yp-wifi::before { content: "\e0e6"; }
+
+/* 交通與生活 */
+.yp-airplane-fill::before { content: "\e04f"; }
+.yp-backpack-fill::before { content: "\e05c"; }
+.yp-bicycle::before { content: "\e063"; }
+.yp-bus-front-fill::before { content: "\e06a"; }
+.yp-car-front-fill::before { content: "\e06d"; }
+.yp-cup-hot-fill::before { content: "\e084"; }
+.yp-flower1::before { content: "\e097"; }
+.yp-hospital::before { content: "\e0a3"; }
+.yp-p-square-fill::before { content: "\e0b2"; }
+.yp-train-front-fill::before { content: "\e0db"; }
+.yp-tree-fill::before { content: "\e0dd"; }
+
+/* 工具 */
+.yp-bounding-box::before { content: "\e12c"; }
+.yp-brush-fill::before { content: "\e12d"; }
+.yp-bucket-fill::before { content: "\e12e"; }
+.yp-calculator-fill::before { content: "\e135"; }
+.yp-crop::before { content: "\e138"; }
+.yp-eraser-fill::before { content: "\e13d"; }
+.yp-eyedropper::before { content: "\e13f"; }
+.yp-gear-wide-connected::before { content: "\e142"; }
+.yp-hammer::before { content: "\e143"; }
+.yp-highlighter::before { content: "\e145"; }
+.yp-magic::before { content: "\e15f"; }
+.yp-magnet-fill::before { content: "\e160"; }
+.yp-nut-fill::before { content: "\e165"; }
+.yp-paint-bucket::before { content: "\e167"; }
+.yp-palette-fill::before { content: "\e168"; }
+.yp-pen-fill::before { content: "\e16a"; }
+.yp-rulers::before { content: "\e16d"; }
+.yp-scissors::before { content: "\e170"; }
+.yp-screwdriver::before { content: "\e171"; }
+.yp-tools::before { content: "\e182"; }
+.yp-vector-pen::before { content: "\e18b"; }
+.yp-wrench::before { content: "\e18f"; }
+.yp-wrench-adjustable::before { content: "\e190"; }
+
+/* UI與鍵盤 */
+.yp-alt::before { content: "\e128"; }
+.yp-app-indicator::before { content: "\e129"; }
+.yp-backspace-fill::before { content: "\e12a"; }
+.yp-border-all::before { content: "\e12b"; }
+.yp-capslock-fill::before { content: "\e136"; }
+.yp-command::before { content: "\e137"; }
+.yp-cursor-fill::before { content: "\e139"; }
+.yp-cursor-text::before { content: "\e13a"; }
+.yp-escape::before { content: "\e13e"; }
+.yp-hand-index-thumb-fill::before { content: "\e144"; }
+.yp-input-cursor-text::before { content: "\e156"; }
+.yp-justify::before { content: "\e157"; }
+.yp-keyboard::before { content: "\e159"; }
+.yp-keyboard-fill::before { content: "\e15a"; }
+.yp-layout-sidebar::before { content: "\e15b"; }
+.yp-layout-split::before { content: "\e15c"; }
+.yp-layout-three-columns::before { content: "\e15d"; }
+.yp-menu-app-fill::before { content: "\e161"; }
+.yp-menu-button-wide-fill::before { content: "\e162"; }
+.yp-mouse-fill::before { content: "\e163"; }
+.yp-mouse2-fill::before { content: "\e164"; }
+.yp-option::before { content: "\e166"; }
+.yp-segmented-nav::before { content: "\e172"; }
+.yp-shift-fill::before { content: "\e17c"; }
+.yp-text-center::before { content: "\e17d"; }
+.yp-text-left::before { content: "\e17e"; }
+.yp-text-right::before { content: "\e17f"; }
+.yp-textarea-resize::before { content: "\e180"; }
+.yp-toggle-off::before { content: "\e0d9"; }
+.yp-toggle-on::before { content: "\e0da"; }
+.yp-toggles::before { content: "\e181"; }
+.yp-type::before { content: "\e183"; }
+.yp-type-bold::before { content: "\e184"; }
+.yp-type-italic::before { content: "\e185"; }
+.yp-type-underline::before { content: "\e186"; }
+.yp-ui-checks::before { content: "\e187"; }
+.yp-ui-checks-grid::before { content: "\e188"; }
+.yp-ui-radios::before { content: "\e189"; }
+.yp-window::before { content: "\e18c"; }
+.yp-window-sidebar::before { content: "\e18d"; }
+.yp-window-stack::before { content: "\e18e"; }
+
+/* 安全 */
+.yp-bug-fill::before { content: "\e12f"; }
+.yp-file-earmark-lock-fill::before { content: "\e140"; }
+.yp-fingerprint::before { content: "\e141"; }
+.yp-incognito::before { content: "\e155"; }
+.yp-key::before { content: "\e158"; }
+.yp-key-fill::before { content: "\e0a8"; }
+.yp-lock::before { content: "\e15e"; }
+.yp-lock-fill::before { content: "\e02d"; }
+.yp-passport-fill::before { content: "\e169"; }
+.yp-person-check-fill::before { content: "\e16b"; }
+.yp-person-lock::before { content: "\e16c"; }
+.yp-safe-fill::before { content: "\e16e"; }
+.yp-safe2-fill::before { content: "\e16f"; }
+.yp-shield::before { content: "\e173"; }
+.yp-shield-check::before { content: "\e03c"; }
+.yp-shield-exclamation::before { content: "\e174"; }
+.yp-shield-fill::before { content: "\e175"; }
+.yp-shield-fill-check::before { content: "\e176"; }
+.yp-shield-lock::before { content: "\e177"; }
+.yp-shield-lock-fill::before { content: "\e0c7"; }
+.yp-shield-plus::before { content: "\e178"; }
+.yp-shield-shaded::before { content: "\e179"; }
+.yp-shield-slash-fill::before { content: "\e17a"; }
+.yp-shield-x::before { content: "\e17b"; }
+.yp-unlock::before { content: "\e18a"; }
+.yp-unlock-fill::before { content: "\e0e2"; }
+
+/* 房屋與建築 */
+.yp-building::before { content: "\e00a"; }
+.yp-building-fill::before { content: "\e130"; }
+.yp-building-fill-add::before { content: "\e131"; }
+.yp-building-fill-check::before { content: "\e132"; }
+.yp-building-fill-lock::before { content: "\e133"; }
+.yp-buildings-fill::before { content: "\e134"; }
+.yp-door-closed-fill::before { content: "\e13b"; }
+.yp-door-open-fill::before { content: "\e13c"; }
+.yp-house::before { content: "\e146"; }
+.yp-house-add-fill::before { content: "\e147"; }
+.yp-house-check-fill::before { content: "\e148"; }
+.yp-house-dash-fill::before { content: "\e149"; }
+.yp-house-door::before { content: "\e14a"; }
+.yp-house-down-fill::before { content: "\e14b"; }
+.yp-house-exclamation-fill::before { content: "\e14c"; }
+.yp-house-fill::before { content: "\e14d"; }
+.yp-house-gear-fill::before { content: "\e14e"; }
+.yp-house-heart-fill::before { content: "\e0a5"; }
+.yp-house-lock-fill::before { content: "\e14f"; }
+.yp-house-slash-fill::before { content: "\e150"; }
+.yp-house-up-fill::before { content: "\e151"; }
+.yp-house-x-fill::before { content: "\e152"; }
+.yp-houses::before { content: "\e153"; }
+.yp-houses-fill::before { content: "\e154"; }
+
+/* 天氣 */
+.yp-cloud-drizzle-fill::before { content: "\e193"; }
+.yp-cloud-fog-fill::before { content: "\e194"; }
+.yp-cloud-fog2-fill::before { content: "\e195"; }
+.yp-cloud-hail-fill::before { content: "\e196"; }
+.yp-cloud-haze-fill::before { content: "\e197"; }
+.yp-cloud-haze2-fill::before { content: "\e198"; }
+.yp-cloud-lightning-fill::before { content: "\e199"; }
+.yp-cloud-lightning-rain-fill::before { content: "\e19a"; }
+.yp-cloud-moon-fill::before { content: "\e19b"; }
+.yp-cloud-rain-fill::before { content: "\e19c"; }
+.yp-cloud-rain-heavy-fill::before { content: "\e19d"; }
+.yp-cloud-sleet-fill::before { content: "\e19e"; }
+.yp-cloud-snow-fill::before { content: "\e19f"; }
+.yp-cloud-sun::before { content: "\e1a0"; }
+.yp-cloud-sun-fill::before { content: "\e07c"; }
+.yp-clouds-fill::before { content: "\e1a1"; }
+.yp-cloudy-fill::before { content: "\e1a2"; }
+.yp-droplet-fill::before { content: "\e1a5"; }
+.yp-droplet-half::before { content: "\e1a6"; }
+.yp-hurricane::before { content: "\e1aa"; }
+.yp-lightning-fill::before { content: "\e1ad"; }
+.yp-moisture::before { content: "\e1b1"; }
+.yp-moon::before { content: "\e1b2"; }
+.yp-moon-fill::before { content: "\e0af"; }
+.yp-moon-stars-fill::before { content: "\e1b3"; }
+.yp-rainbow::before { content: "\e1b8"; }
+.yp-snow::before { content: "\e1bd"; }
+.yp-snow2::before { content: "\e1be"; }
+.yp-snow3::before { content: "\e1bf"; }
+.yp-stars::before { content: "\e1c2"; }
+.yp-sun::before { content: "\e1c6"; }
+.yp-sun-fill::before { content: "\e0d2"; }
+.yp-sunrise-fill::before { content: "\e1c7"; }
+.yp-sunset-fill::before { content: "\e1c8"; }
+.yp-thermometer-half::before { content: "\e1ca"; }
+.yp-thermometer-high::before { content: "\e1cb"; }
+.yp-thermometer-low::before { content: "\e1cc"; }
+.yp-thermometer-snow::before { content: "\e1cd"; }
+.yp-thermometer-sun::before { content: "\e1ce"; }
+.yp-tornado::before { content: "\e1d0"; }
+.yp-tsunami::before { content: "\e1d1"; }
+.yp-umbrella::before { content: "\e1d4"; }
+.yp-umbrella-fill::before { content: "\e0e0"; }
+.yp-wind::before { content: "\e1d8"; }
+
+/* 品牌 */
+.yp-adobe::before { content: "\e1de"; }
+.yp-airbnb::before { content: "\e1df"; }
+.yp-alibaba::before { content: "\e1e0"; }
+.yp-alipay::before { content: "\e1e1"; }
+.yp-amazon::before { content: "\e1e2"; }
+.yp-american-express::before { content: "\e1e3"; }
+.yp-apple-music::before { content: "\e1e4"; }
+.yp-apple-pay::before { content: "\e1e5"; }
+.yp-asus::before { content: "\e1e6"; }
+.yp-booking::before { content: "\e1e7"; }
+.yp-canva::before { content: "\e1e8"; }
+.yp-dropbox::before { content: "\e1e9"; }
+.yp-ebay::before { content: "\e1ea"; }
+.yp-etsy::before { content: "\e1eb"; }
+.yp-figma::before { content: "\e1ec"; }
+.yp-foodpanda::before { content: "\e1ed"; }
+.yp-git::before { content: "\e1ee"; }
+.yp-google-chrome::before { content: "\e1ef"; }
+.yp-google-drive::before { content: "\e1f0"; }
+.yp-google-pay::before { content: "\e1f1"; }
+.yp-google-play::before { content: "\e1f2"; }
+.yp-hbo::before { content: "\e1f3"; }
+.yp-ikea::before { content: "\e1f4"; }
+.yp-jcb::before { content: "\e1f5"; }
+.yp-line-pay::before { content: "\e20e"; }
+.yp-mastercard::before { content: "\e1f6"; }
+.yp-mcdonalds::before { content: "\e1f7"; }
+.yp-microsoft::before { content: "\e1f8"; }
+.yp-netflix::before { content: "\e1f9"; }
+.yp-nintendo-switch::before { content: "\e1fa"; }
+.yp-notion::before { content: "\e1fb"; }
+.yp-nvidia::before { content: "\e1fc"; }
+.yp-paypal::before { content: "\e1fd"; }
+.yp-playstation::before { content: "\e1fe"; }
+.yp-samsung::before { content: "\e1ff"; }
+.yp-shopee::before { content: "\e200"; }
+.yp-shopify::before { content: "\e201"; }
+.yp-sony::before { content: "\e202"; }
+.yp-starbucks::before { content: "\e203"; }
+.yp-stripe::before { content: "\e204"; }
+.yp-tesla::before { content: "\e205"; }
+.yp-uber::before { content: "\e206"; }
+.yp-uber-eats::before { content: "\e207"; }
+.yp-ubuntu::before { content: "\e208"; }
+.yp-unity::before { content: "\e209"; }
+.yp-visa::before { content: "\e20a"; }
+.yp-windows::before { content: "\e20b"; }
+.yp-xbox::before { content: "\e20c"; }
+.yp-youtube-music::before { content: "\e20d"; }
