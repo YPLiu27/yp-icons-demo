@@ -1,8 +1,8 @@
-/*! yp-icons | 531 icons | glyphs from Bootstrap Icons (MIT), Phosphor Icons (MIT), Simple Icons (CC0), theSVG (MIT); see LICENSE-*.txt */
+/*! yp-icons | 574 icons | glyphs from Bootstrap Icons (MIT), Phosphor Icons (MIT), Simple Icons (CC0), theSVG (MIT); see LICENSE-*.txt */
 @font-face {
   font-family: "yp-icons";
-  src: url("fonts/yp-icons.woff2?v=049391ea") format("woff2"),
-       url("fonts/yp-icons.woff?v=049391ea") format("woff");
+  src: url("fonts/yp-icons.woff2?v=165691a8") format("woff2"),
+       url("fonts/yp-icons.woff?v=165691a8") format("woff");
   font-display: block;
 }
 
@@ -143,35 +143,22 @@
 .yp-zoom-in::before { content: "\e04e"; }
 .yp-zoom-out::before { content: "\e0e7"; }
 
-/* 聯絡與位置 */
+/* 位置與時間 */
 .yp-alarm::before { content: "\e050"; }
-.yp-at::before { content: "\e05b"; }
 .yp-calendar-check::before { content: "\e06b"; }
 .yp-calendar-event::before { content: "\e06c"; }
 .yp-calendar3::before { content: "\e00b"; }
-.yp-chat-dots-fill::before { content: "\e00e"; }
-.yp-chat-fill::before { content: "\e075"; }
-.yp-chat-left-text-fill::before { content: "\e076"; }
 .yp-clock-fill::before { content: "\e015"; }
 .yp-compass::before { content: "\e080"; }
-.yp-envelope::before { content: "\e08c"; }
-.yp-envelope-fill::before { content: "\e018"; }
 .yp-geo-alt::before { content: "\e09b"; }
 .yp-geo-alt-fill::before { content: "\e01f"; }
 .yp-globe::before { content: "\e020"; }
 .yp-globe-asia-australia::before { content: "\e210"; }
 .yp-globe2::before { content: "\e211"; }
-.yp-headset::before { content: "\e0a2"; }
-.yp-mailbox::before { content: "\e0ac"; }
 .yp-map::before { content: "\e02e"; }
-.yp-phone::before { content: "\e032"; }
 .yp-pin-map-fill::before { content: "\e0bc"; }
 .yp-qr-code::before { content: "\e0c0"; }
 .yp-qr-code-scan::before { content: "\e212"; }
-.yp-send-fill::before { content: "\e03a"; }
-.yp-telephone::before { content: "\e0d5"; }
-.yp-telephone-fill::before { content: "\e041"; }
-.yp-translate::before { content: "\e045"; }
 
 /* 商務與購物 */
 .yp-award-fill::before { content: "\e006"; }
@@ -600,3 +587,61 @@
 .yp-windows::before { content: "\e20b"; }
 .yp-xbox::before { content: "\e20c"; }
 .yp-youtube-music::before { content: "\e20d"; }
+
+/* 通訊 */
+.yp-at::before { content: "\e05b"; }
+.yp-broadcast::before { content: "\e214"; }
+.yp-broadcast-pin::before { content: "\e215"; }
+.yp-camera-video-fill::before { content: "\e216"; }
+.yp-chat::before { content: "\e217"; }
+.yp-chat-dots::before { content: "\e218"; }
+.yp-chat-dots-fill::before { content: "\e00e"; }
+.yp-chat-fill::before { content: "\e075"; }
+.yp-chat-heart-fill::before { content: "\e219"; }
+.yp-chat-left-dots-fill::before { content: "\e21a"; }
+.yp-chat-left-text-fill::before { content: "\e076"; }
+.yp-chat-quote-fill::before { content: "\e21b"; }
+.yp-chat-right-dots-fill::before { content: "\e21c"; }
+.yp-chat-right-text-fill::before { content: "\e21d"; }
+.yp-chat-square-dots-fill::before { content: "\e21e"; }
+.yp-chat-square-text-fill::before { content: "\e21f"; }
+.yp-chat-text::before { content: "\e220"; }
+.yp-envelope::before { content: "\e08c"; }
+.yp-envelope-at-fill::before { content: "\e221"; }
+.yp-envelope-check-fill::before { content: "\e222"; }
+.yp-envelope-fill::before { content: "\e018"; }
+.yp-envelope-heart-fill::before { content: "\e223"; }
+.yp-envelope-open::before { content: "\e224"; }
+.yp-envelope-open-fill::before { content: "\e225"; }
+.yp-envelope-paper-fill::before { content: "\e226"; }
+.yp-envelope-plus-fill::before { content: "\e227"; }
+.yp-headset::before { content: "\e0a2"; }
+.yp-inbox-fill::before { content: "\e228"; }
+.yp-inboxes-fill::before { content: "\e229"; }
+.yp-mailbox::before { content: "\e0ac"; }
+.yp-mailbox2::before { content: "\e22a"; }
+.yp-megaphone::before { content: "\e22b"; }
+.yp-megaphone-fill::before { content: "\e22c"; }
+.yp-mic::before { content: "\e22d"; }
+.yp-person-lines-fill::before { content: "\e22e"; }
+.yp-person-vcard-fill::before { content: "\e22f"; }
+.yp-person-video3::before { content: "\e230"; }
+.yp-phone::before { content: "\e032"; }
+.yp-phone-vibrate-fill::before { content: "\e231"; }
+.yp-postage-fill::before { content: "\e232"; }
+.yp-postcard-fill::before { content: "\e233"; }
+.yp-reception-4::before { content: "\e234"; }
+.yp-reply-all-fill::before { content: "\e235"; }
+.yp-rss-fill::before { content: "\e236"; }
+.yp-send::before { content: "\e237"; }
+.yp-send-check-fill::before { content: "\e238"; }
+.yp-send-fill::before { content: "\e03a"; }
+.yp-telephone::before { content: "\e0d5"; }
+.yp-telephone-fill::before { content: "\e041"; }
+.yp-telephone-forward-fill::before { content: "\e239"; }
+.yp-telephone-inbound-fill::before { content: "\e23a"; }
+.yp-telephone-outbound-fill::before { content: "\e23b"; }
+.yp-telephone-plus-fill::before { content: "\e23c"; }
+.yp-telephone-x-fill::before { content: "\e23d"; }
+.yp-translate::before { content: "\e045"; }
+.yp-voicemail::before { content: "\e23e"; }
