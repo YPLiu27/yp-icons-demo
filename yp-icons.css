@@ -1,8 +1,8 @@
-/*! yp-icons | 526 icons | glyphs from Bootstrap Icons (MIT), Phosphor Icons (MIT), Simple Icons (CC0), theSVG (MIT); see LICENSE-*.txt */
+/*! yp-icons | 531 icons | glyphs from Bootstrap Icons (MIT), Phosphor Icons (MIT), Simple Icons (CC0), theSVG (MIT); see LICENSE-*.txt */
 @font-face {
   font-family: "yp-icons";
-  src: url("fonts/yp-icons.woff2?v=1119d75d") format("woff2"),
-       url("fonts/yp-icons.woff?v=1119d75d") format("woff");
+  src: url("fonts/yp-icons.woff2?v=049391ea") format("woff2"),
+       url("fonts/yp-icons.woff?v=049391ea") format("woff");
   font-display: block;
 }
 
@@ -133,6 +133,7 @@
 .yp-plus-circle-fill::before { content: "\e0bf"; }
 .yp-plus-lg::before { content: "\e035"; }
 .yp-search::before { content: "\e039"; }
+.yp-share::before { content: "\e213"; }
 .yp-sliders::before { content: "\e0cb"; }
 .yp-sort-down::before { content: "\e0ce"; }
 .yp-sort-up::before { content: "\e0cf"; }
@@ -158,12 +159,15 @@
 .yp-geo-alt::before { content: "\e09b"; }
 .yp-geo-alt-fill::before { content: "\e01f"; }
 .yp-globe::before { content: "\e020"; }
+.yp-globe-asia-australia::before { content: "\e210"; }
+.yp-globe2::before { content: "\e211"; }
 .yp-headset::before { content: "\e0a2"; }
 .yp-mailbox::before { content: "\e0ac"; }
 .yp-map::before { content: "\e02e"; }
 .yp-phone::before { content: "\e032"; }
 .yp-pin-map-fill::before { content: "\e0bc"; }
 .yp-qr-code::before { content: "\e0c0"; }
+.yp-qr-code-scan::before { content: "\e212"; }
 .yp-send-fill::before { content: "\e03a"; }
 .yp-telephone::before { content: "\e0d5"; }
 .yp-telephone-fill::before { content: "\e041"; }
@@ -244,6 +248,7 @@
 /* 狀態與提示 */
 .yp-bell-fill::before { content: "\e062"; }
 .yp-bookmark-fill::before { content: "\e066"; }
+.yp-bookmark-star-fill::before { content: "\e20f"; }
 .yp-check-circle-fill::before { content: "\e00f"; }
 .yp-emoji-smile::before { content: "\e08b"; }
 .yp-exclamation-circle-fill::before { content: "\e08d"; }
