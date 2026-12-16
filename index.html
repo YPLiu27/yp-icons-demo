@@ -71,6 +71,7 @@
 
   /* ── 區塊標題 ── */
   .sec-head { display: grid; grid-template-columns: auto 1fr auto; align-items: baseline; gap: 16px; margin: clamp(48px, 6vw, 80px) 0 0; padding-bottom: 14px; border-bottom: 2px solid var(--ink); }
+  .sec-head.no-num { grid-template-columns: 1fr auto; }
   .sec-head .num { font: 500 13px/1 var(--mono); color: var(--accent); }
   .sec-head h2 { margin: 0; font: 900 clamp(26px, 3.2vw, 40px)/1 var(--sans); letter-spacing: -.02em; }
   .sec-head .count { font: 400 13px/1 var(--mono); color: var(--sub); }
@@ -165,7 +166,10 @@
 </div>
 
 <main class="wrap">
-  <header class="sec-head"><span class="num">00</span><h2>用法</h2><span class="count">usage</span></header>
+  <div id="icons"></div>
+  <p class="empty" id="empty" hidden><b>0</b>沒有符合的圖示</p>
+
+  <header class="sec-head no-num"><h2>用法</h2><span class="count">usage</span></header>
   <div class="usage">
     <div>
       <h3>基本</h3>
@@ -190,9 +194,6 @@
 <b>yp-flip-h</b> / <b>yp-flip-v</b> / <b>yp-flip-both</b></code>
     </div>
   </div>
-
-  <div id="icons"></div>
-  <p class="empty" id="empty" hidden><b>0</b>沒有符合的圖示</p>
 </main>
 
 <footer>
@@ -243,6 +244,9 @@
     catSelect.value = v;
     apply();
     layoutCats();
+    // 捲到圖示開頭（固定工具列的正下方），讓切換分類看得到變化
+    const top = icons.getBoundingClientRect().top + scrollY - document.querySelector('.toolbar').offsetHeight - 24;
+    scrollTo({ top, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   }
   catsNav.addEventListener('click', e => { const b = e.target.closest('button'); if (b) setCat(b.dataset.cat); });
 
