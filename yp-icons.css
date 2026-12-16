@@ -1,8 +1,8 @@
-/*! yp-icons | 574 icons | glyphs from Bootstrap Icons (MIT), Phosphor Icons (MIT), Simple Icons (CC0), theSVG (MIT); see LICENSE-*.txt */
+/*! yp-icons | 575 icons | glyphs from Bootstrap Icons (MIT), Phosphor Icons (MIT), Simple Icons (CC0), theSVG (MIT); see LICENSE-*.txt */
 @font-face {
   font-family: "yp-icons";
-  src: url("fonts/yp-icons.woff2?v=165691a8") format("woff2"),
-       url("fonts/yp-icons.woff?v=165691a8") format("woff");
+  src: url("fonts/yp-icons.woff2?v=20ed6e4c") format("woff2"),
+       url("fonts/yp-icons.woff?v=20ed6e4c") format("woff");
   font-display: block;
 }
 
@@ -125,6 +125,7 @@
 .yp-funnel-fill::before { content: "\e01d"; }
 .yp-grid-3x3-gap-fill::before { content: "\e127"; }
 .yp-grid-fill::before { content: "\e021"; }
+.yp-grid-fill02::before { content: "\e240"; }
 .yp-house-door-fill::before { content: "\e023"; }
 .yp-link-45deg::before { content: "\e029"; }
 .yp-list::before { content: "\e02b"; }
