@@ -1,8 +1,8 @@
-/*! yp-icons | 578 icons | glyphs from Bootstrap Icons (MIT), Phosphor Icons (MIT), Simple Icons (CC0), theSVG (MIT); see LICENSE-*.txt */
+/*! yp-icons | 640 icons | glyphs from Bootstrap Icons (MIT), Phosphor Icons (MIT), Simple Icons (CC0), theSVG (MIT); see LICENSE-*.txt */
 @font-face {
   font-family: "yp-icons";
-  src: url("fonts/yp-icons.woff2?v=1cd572d6") format("woff2"),
-       url("fonts/yp-icons.woff?v=1cd572d6") format("woff");
+  src: url("fonts/yp-icons.woff2?v=80f7ee43") format("woff2"),
+       url("fonts/yp-icons.woff?v=80f7ee43") format("woff");
   font-display: block;
 }
 
@@ -289,6 +289,7 @@
 .yp-google-meet::before { content: "\e1a9"; }
 .yp-hugging-face::before { content: "\e0f2"; }
 .yp-instagram::before { content: "\e026"; }
+.yp-instagram-fill::before { content: "\e251"; }
 .yp-kakaotalk::before { content: "\e1ab"; }
 .yp-kuaishou::before { content: "\e1ac"; }
 .yp-line::before { content: "\e028"; }
@@ -361,17 +362,78 @@
 .yp-wifi::before { content: "\e0e6"; }
 
 /* 交通與生活 */
+.yp-airplane::before { content: "\e244"; }
+.yp-airplane-engines::before { content: "\e245"; }
+.yp-airplane-engines-fill::before { content: "\e246"; }
 .yp-airplane-fill::before { content: "\e04f"; }
 .yp-backpack-fill::before { content: "\e05c"; }
 .yp-bicycle::before { content: "\e063"; }
+.yp-bus-front::before { content: "\e247"; }
 .yp-bus-front-fill::before { content: "\e06a"; }
+.yp-car-front::before { content: "\e248"; }
 .yp-car-front-fill::before { content: "\e06d"; }
 .yp-cup-hot-fill::before { content: "\e084"; }
+.yp-ev-front::before { content: "\e249"; }
+.yp-ev-front-fill::before { content: "\e24a"; }
+.yp-ev-station::before { content: "\e24b"; }
+.yp-ev-station-fill::before { content: "\e24c"; }
 .yp-flower1::before { content: "\e097"; }
+.yp-fuel-pump::before { content: "\e24d"; }
+.yp-fuel-pump-diesel::before { content: "\e24e"; }
+.yp-fuel-pump-diesel-fill::before { content: "\e24f"; }
+.yp-fuel-pump-fill::before { content: "\e250"; }
 .yp-hospital::before { content: "\e0a3"; }
 .yp-p-square-fill::before { content: "\e0b2"; }
+.yp-scooter::before { content: "\e252"; }
+.yp-sign-dead-end::before { content: "\e253"; }
+.yp-sign-dead-end-fill::before { content: "\e254"; }
+.yp-sign-do-not-enter::before { content: "\e255"; }
+.yp-sign-do-not-enter-fill::before { content: "\e256"; }
+.yp-sign-intersection::before { content: "\e257"; }
+.yp-sign-intersection-fill::before { content: "\e258"; }
+.yp-sign-intersection-side::before { content: "\e259"; }
+.yp-sign-intersection-side-fill::before { content: "\e25a"; }
+.yp-sign-intersection-t::before { content: "\e25b"; }
+.yp-sign-intersection-t-fill::before { content: "\e25c"; }
+.yp-sign-intersection-y::before { content: "\e25d"; }
+.yp-sign-intersection-y-fill::before { content: "\e25e"; }
+.yp-sign-merge-left::before { content: "\e25f"; }
+.yp-sign-merge-left-fill::before { content: "\e260"; }
+.yp-sign-merge-right::before { content: "\e261"; }
+.yp-sign-merge-right-fill::before { content: "\e262"; }
+.yp-sign-no-left-turn::before { content: "\e263"; }
+.yp-sign-no-left-turn-fill::before { content: "\e264"; }
+.yp-sign-no-parking::before { content: "\e265"; }
+.yp-sign-no-parking-fill::before { content: "\e266"; }
+.yp-sign-no-right-turn::before { content: "\e267"; }
+.yp-sign-no-right-turn-fill::before { content: "\e268"; }
+.yp-sign-railroad::before { content: "\e269"; }
+.yp-sign-railroad-fill::before { content: "\e26a"; }
+.yp-sign-stop::before { content: "\e26b"; }
+.yp-sign-stop-fill::before { content: "\e26c"; }
+.yp-sign-stop-lights::before { content: "\e26d"; }
+.yp-sign-stop-lights-fill::before { content: "\e26e"; }
+.yp-sign-turn-left::before { content: "\e26f"; }
+.yp-sign-turn-left-fill::before { content: "\e270"; }
+.yp-sign-turn-right::before { content: "\e271"; }
+.yp-sign-turn-right-fill::before { content: "\e272"; }
+.yp-sign-turn-slight-left::before { content: "\e273"; }
+.yp-sign-turn-slight-left-fill::before { content: "\e274"; }
+.yp-sign-turn-slight-right::before { content: "\e275"; }
+.yp-sign-turn-slight-right-fill::before { content: "\e276"; }
+.yp-sign-yield::before { content: "\e277"; }
+.yp-sign-yield-fill::before { content: "\e278"; }
+.yp-taxi-front::before { content: "\e279"; }
+.yp-taxi-front-fill::before { content: "\e27a"; }
+.yp-train-freight-front::before { content: "\e27b"; }
+.yp-train-freight-front-fill::before { content: "\e27c"; }
+.yp-train-front::before { content: "\e27d"; }
 .yp-train-front-fill::before { content: "\e0db"; }
+.yp-train-lightrail-front::before { content: "\e27e"; }
+.yp-train-lightrail-front-fill::before { content: "\e27f"; }
 .yp-tree-fill::before { content: "\e0dd"; }
+.yp-truck-front::before { content: "\e280"; }
+.yp-truck-front-fill::before { content: "\e281"; }
 
 /* 工具 */
 .yp-bounding-box::before { content: "\e12c"; }
