@@ -1,8 +1,8 @@
-/*! yp-icons | 575 icons | glyphs from Bootstrap Icons (MIT), Phosphor Icons (MIT), Simple Icons (CC0), theSVG (MIT); see LICENSE-*.txt */
+/*! yp-icons | 578 icons | glyphs from Bootstrap Icons (MIT), Phosphor Icons (MIT), Simple Icons (CC0), theSVG (MIT); see LICENSE-*.txt */
 @font-face {
   font-family: "yp-icons";
-  src: url("fonts/yp-icons.woff2?v=20ed6e4c") format("woff2"),
-       url("fonts/yp-icons.woff?v=20ed6e4c") format("woff");
+  src: url("fonts/yp-icons.woff2?v=1cd572d6") format("woff2"),
+       url("fonts/yp-icons.woff?v=1cd572d6") format("woff");
   font-display: block;
 }
 
@@ -277,6 +277,7 @@
 .yp-douban::before { content: "\e1a4"; }
 .yp-dribbble::before { content: "\e08a"; }
 .yp-facebook::before { content: "\e01b"; }
+.yp-facebook-box::before { content: "\e241"; }
 .yp-facebook-f::before { content: "\e0e9"; }
 .yp-flickr::before { content: "\e1a7"; }
 .yp-github::before { content: "\e09d"; }
@@ -291,6 +292,8 @@
 .yp-kakaotalk::before { content: "\e1ab"; }
 .yp-kuaishou::before { content: "\e1ac"; }
 .yp-line::before { content: "\e028"; }
+.yp-line-box::before { content: "\e242"; }
+.yp-line-circle::before { content: "\e243"; }
 .yp-linkedin::before { content: "\e02a"; }
 .yp-mastodon::before { content: "\e1ae"; }
 .yp-medium::before { content: "\e1af"; }
