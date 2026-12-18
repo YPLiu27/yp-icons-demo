@@ -1,8 +1,8 @@
-/*! yp-icons | 640 icons | glyphs from Bootstrap Icons (MIT), Phosphor Icons (MIT), Simple Icons (CC0), theSVG (MIT); see LICENSE-*.txt */
+/*! yp-icons | 651 icons | glyphs from Bootstrap Icons (MIT), Phosphor Icons (MIT), Simple Icons (CC0), theSVG (MIT); see LICENSE-*.txt */
 @font-face {
   font-family: "yp-icons";
-  src: url("fonts/yp-icons.woff2?v=80f7ee43") format("woff2"),
-       url("fonts/yp-icons.woff?v=80f7ee43") format("woff");
+  src: url("fonts/yp-icons.woff2?v=82494ce5") format("woff2"),
+       url("fonts/yp-icons.woff?v=82494ce5") format("woff");
   font-display: block;
 }
 
@@ -85,7 +85,9 @@
 .yp-arrows-collapse::before { content: "\e114"; }
 .yp-arrows-expand::before { content: "\e115"; }
 .yp-arrows-fullscreen::before { content: "\e116"; }
+.yp-arrows-fullscreen-in::before { content: "\e282"; }
 .yp-arrows-move::before { content: "\e117"; }
+.yp-arrows-move-in::before { content: "\e283"; }
 .yp-caret-down::before { content: "\e11b"; }
 .yp-caret-down-fill::before { content: "\e06e"; }
 .yp-caret-left::before { content: "\e11c"; }
@@ -100,7 +102,11 @@
 .yp-chevron-compact-up::before { content: "\e122"; }
 .yp-chevron-double-down::before { content: "\e123"; }
 .yp-chevron-double-left::before { content: "\e077"; }
+.yp-chevron-double-left02::before { content: "\e28a"; }
+.yp-chevron-double-left03::before { content: "\e28b"; }
 .yp-chevron-double-right::before { content: "\e078"; }
+.yp-chevron-double-right02::before { content: "\e28c"; }
+.yp-chevron-double-right03::before { content: "\e28d"; }
 .yp-chevron-double-up::before { content: "\e124"; }
 .yp-chevron-down::before { content: "\e011"; }
 .yp-chevron-left::before { content: "\e012"; }
@@ -117,6 +123,9 @@
 .yp-box-arrow-up::before { content: "\e11a"; }
 .yp-box-arrow-up-right::before { content: "\e008"; }
 .yp-check-lg::before { content: "\e010"; }
+.yp-check-lg02::before { content: "\e28e"; }
+.yp-check-lg03::before { content: "\e28f"; }
+.yp-check-lg04::before { content: "\e290"; }
 .yp-dash-circle-fill::before { content: "\e086"; }
 .yp-dash-lg::before { content: "\e016"; }
 .yp-filter::before { content: "\e094"; }
@@ -134,6 +143,8 @@
 .yp-plus-circle-fill::before { content: "\e0bf"; }
 .yp-plus-lg::before { content: "\e035"; }
 .yp-search::before { content: "\e039"; }
+.yp-search02::before { content: "\e288"; }
+.yp-search03::before { content: "\e289"; }
 .yp-share::before { content: "\e213"; }
 .yp-sliders::before { content: "\e0cb"; }
 .yp-sort-down::before { content: "\e0ce"; }
