@@ -1,0 +1,22 @@
+yp-icons 授權條款
+
+Copyright (c) 2026 YiPingLiu. All rights reserved.
+
+一、適用範圍
+本條款適用於 yp-icons 的自製圖示、字型檔（yp-icons.woff2、yp-icons.woff）、
+CSS，以及圖示的命名與碼位編排。
+取自第三方的圖形（Bootstrap Icons、Phosphor Icons、Simple Icons、theSVG）
+仍依各自的原授權，見同資料夾的其他 LICENSE-*.txt，不受本條款限制。
+
+二、授權對象
+僅限以下經權利人 YiPingLiu 授權的對象使用：
+  1. 揚京快客。
+  2. 揚京快客的客戶。
+  3. 與權利人另行簽約或付費取得授權的使用者，依約定範圍使用。
+
+三、限制
+除上述對象外，未經權利人同意，不得使用、重製、修改、散布、轉售或再授權
+本字型及其自製圖示。
+
+四、品牌標誌
+圖示中的品牌標誌為各品牌的商標，使用時須遵守該品牌的使用規範。

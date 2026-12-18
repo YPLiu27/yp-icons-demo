@@ -1,8 +1,8 @@
-/*! yp-icons | 651 icons | glyphs from Bootstrap Icons (MIT), Phosphor Icons (MIT), Simple Icons (CC0), theSVG (MIT); see LICENSE-*.txt */
+/*! yp-icons | (c) 2026 YiPingLiu, licensed only to 揚京快客 and its clients or by separate agreement, see LICENSE-yp-icons.txt | 656 icons | glyphs from Bootstrap Icons (MIT), Phosphor Icons (MIT), Simple Icons (CC0), theSVG (MIT); see LICENSE-*.txt */
 @font-face {
   font-family: "yp-icons";
-  src: url("fonts/yp-icons.woff2?v=82494ce5") format("woff2"),
-       url("fonts/yp-icons.woff?v=82494ce5") format("woff");
+  src: url("fonts/yp-icons.woff2?v=6851c02b") format("woff2"),
+       url("fonts/yp-icons.woff?v=6851c02b") format("woff");
   font-display: block;
 }
 
@@ -157,9 +157,14 @@
 
 /* 位置與時間 */
 .yp-alarm::before { content: "\e050"; }
+.yp-calendar-bell::before { content: "\e295"; }
 .yp-calendar-check::before { content: "\e06b"; }
+.yp-calendar-check2::before { content: "\e291"; }
+.yp-calendar-clock::before { content: "\e292"; }
 .yp-calendar-event::before { content: "\e06c"; }
 .yp-calendar3::before { content: "\e00b"; }
+.yp-calendar4::before { content: "\e293"; }
+.yp-calendar4-s::before { content: "\e294"; }
 .yp-clock-fill::before { content: "\e015"; }
 .yp-compass::before { content: "\e080"; }
 .yp-geo-alt::before { content: "\e09b"; }
